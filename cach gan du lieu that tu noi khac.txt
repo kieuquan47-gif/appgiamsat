@@ -1,0 +1,8 @@
+Cách gắn dữ liệu thật từ máy nơi khác
+Lưu đoạn mã trên thành file index.html rồi mở bằng trình duyệt.
+
+Khi máy nơi khác gửi dữ liệu về (qua WebSocket, MQTT, HTTP polling hoặc Serial), chỉ cần gọi hàm:
+
+receiveReportFromRemote("LOST", "May-Xa-01") khi máy đó báo mất tín hiệu → đèn chuyển đỏ nháy liên tục.
+
+receiveReportFromRemote("OK", "May-Xa-01") khi máy đó báo có tín hiệu lại → đèn chuyển xanh ổn định.
